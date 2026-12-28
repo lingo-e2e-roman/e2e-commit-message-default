@@ -1,0 +1,12 @@
+{
+  "engineId": "eng_z1PwEyjyNs9fLiHtm0aB",
+  "sourceLocale": "en",
+  "targetLocales": [
+    "de"
+  ],
+  "files": [
+    {
+      "pattern": "locales/en.json"
+    }
+  ]
+}
